@@ -1,3 +1,61 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# DreamTalk: Talking Head Videos From One Photo and an Audio Clip
+
+**Research code by ali-vilab that animates a portrait with speech or songs in many speaking styles. Related: our current guides for talking avatars and lip sync on your own GPU.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=6LkyNG0Xq9A"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **SECourses keeps this copy for its Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Questions? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [ali-vilab/dreamtalk](https://github.com/ali-vilab/dreamtalk)
+
+DreamTalk makes a portrait speak or sing. A diffusion model turns the audio into expressive face motion, and a style clip sets how the person talks. It accepts several languages, songs and noisy recordings.
+
+The project dates from December 2023; the tutorials below use newer talking avatar models.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=6LkyNG0Xq9A"><img src="https://img.youtube.com/vi/6LkyNG0Xq9A/maxresdefault.jpg" width="100%" alt="Your Photo Becomes a Presenter: Talking AI Avatar Videos Locally With LongCat in SwarmUI"></a><br><a href="https://www.youtube.com/watch?v=6LkyNG0Xq9A"><b>Your Photo Becomes a Presenter: Talking AI Avatar Videos Locally With LongCat in SwarmUI</b></a><br><a href="https://furkangozukara.com/videos/turn-your-photo-and-voice-into-a-talking-video-on-your-own-gpu-with/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=aOM_YEiskLg"><img src="https://img.youtube.com/vi/aOM_YEiskLg/maxresdefault.jpg" width="100%" alt="15 AI Avatar Models Tested on One Face and One Voice: You Pick the Winner (4K)"></a><br><a href="https://www.youtube.com/watch?v=aOM_YEiskLg"><b>15 AI Avatar Models Tested on One Face and One Voice: You Pick the Winner (4K)</b></a><br><a href="https://furkangozukara.com/videos/which-ai-talking-avatar-looks-most-real-minimax-h3-longcat-and-more/">Chapters, notes and transcript</a></td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=FPtpNrmuwXk"><img src="https://img.youtube.com/vi/FPtpNrmuwXk/maxresdefault.jpg" width="100%" alt="Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast"></a><br><a href="https://www.youtube.com/watch?v=FPtpNrmuwXk"><b>Animate Static Photos into Talking Videos with LivePortrait AI Compose Perfect Expressions Fast</b></a><br><a href="https://furkangozukara.com/videos/animate-static-photos-into-talking-videos-with-liveportrait-ai/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [LongCat Avatar Tutorial: Turn Your Photo and Voice Into a Talking Video](https://furkangozukara.com/apps/longcat-avatar-tutorial-turn-your-photo-and-voice-into-a-talking-video/): LongCat Avatar 1.6 turns one photo and one audio file into a lip-synced talking video on your own GPU; our 3-step preset runs 2.9x faster than 8 steps.
+- [AI Lip Sync & Talking Avatar Tutorials: Turn a Photo Into a Talking Video](https://furkangozukara.com/playlists/ai-lip-sync-talking-avatar-tutorials-turn-a-photo-into-a-talking-video/): Make a photo talk or sing from an audio clip, dub videos with matching lip movement and build talking AI avatars on your own PC or a cloud GPU.
+- [Face Swap, Deepfake and Talking Avatar Apps](https://furkangozukara.com/topics/face-swap/): FaceFusion, VisoMaster, Rope, Roop Unleashed, Deep Live Cam, LivePortrait, FantasyTalking and other face and portrait apps with 1-click installers.
+
+## 🧩 Related SECourses apps and posts
+
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+- **[SwarmUI Auto Installer & Ultimate Image and Video Model Downloader](https://www.patreon.com/posts/114517862)**: SwarmUI auto installer with extensions plus a unified AI models downloader for SwarmUI, ComfyUI, Automatic1111 and Forge, with 105 ready SwarmUI presets. ([guide](https://furkangozukara.com/apps/swarmui-auto-installer-ultimate-image-and-video-model-downloader/))
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 <h2 align="center">DreamTalk: When Expressive Talking Head Generation <br> Meets Diffusion Probabilistic Models</h2>
 <p align="center">
   <a href='https://dreamtalk-project.github.io/'><img src='https://img.shields.io/badge/Project-Page-Green'></a> <a href='https://arxiv.org/abs/2312.09767'><img src='https://img.shields.io/badge/Paper-Arxiv-red'></a> <a href='https://youtu.be/VF4vlE6ZqWQ'><img src='https://badges.aleen42.com/src/youtube.svg'></a>
